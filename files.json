@@ -41,18 +41,6 @@
       ]
     },
     {
-      "name": "Business Studies",
-      "path": "Business Studies",
-      "type": "dir",
-      "children": []
-    },
-    {
-      "name": "Economics",
-      "path": "Economics",
-      "type": "dir",
-      "children": []
-    },
-    {
       "name": "English",
       "path": "English",
       "type": "dir",
