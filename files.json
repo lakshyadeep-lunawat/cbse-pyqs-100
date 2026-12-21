@@ -1,0 +1,106 @@
+{
+  "name": "",
+  "path": "",
+  "type": "dir",
+  "children": [
+    {
+      "name": "Accounts",
+      "path": "Accounts",
+      "type": "dir",
+      "children": [
+        {
+          "name": "CBSE_Class12_Accountancy_055_2027_Model_Paper.pdf",
+          "path": "Accounts/CBSE_Class12_Accountancy_055_2027_Model_Paper.pdf",
+          "type": "file",
+          "ext": ".pdf"
+        },
+        {
+          "name": "CBSE_Class12_Accountancy_055_Guide_and_Question_Bank_2027.pdf",
+          "path": "Accounts/CBSE_Class12_Accountancy_055_Guide_and_Question_Bank_2027.pdf",
+          "type": "file",
+          "ext": ".pdf"
+        },
+        {
+          "name": "CBSE_Class12_Accountancy_055_Solutions_Official_Marking_Schemes.pdf",
+          "path": "Accounts/CBSE_Class12_Accountancy_055_Solutions_Official_Marking_Schemes.pdf",
+          "type": "file",
+          "ext": ".pdf"
+        },
+        {
+          "name": "Gemini generated.pdf",
+          "path": "Accounts/Gemini generated.pdf",
+          "type": "file",
+          "ext": ".pdf"
+        },
+        {
+          "name": "qa_report.md",
+          "path": "Accounts/qa_report.md",
+          "type": "file",
+          "ext": ".md"
+        }
+      ]
+    },
+    {
+      "name": "Business Studies",
+      "path": "Business Studies",
+      "type": "dir",
+      "children": []
+    },
+    {
+      "name": "Economics",
+      "path": "Economics",
+      "type": "dir",
+      "children": []
+    },
+    {
+      "name": "English",
+      "path": "English",
+      "type": "dir",
+      "children": [
+        {
+          "name": "English_Core_301_2027_Practice_Paper.pdf",
+          "path": "English/English_Core_301_2027_Practice_Paper.pdf",
+          "type": "file",
+          "ext": ".pdf"
+        },
+        {
+          "name": "English_Core_301_Topicwise_Question_Bank.pdf",
+          "path": "English/English_Core_301_Topicwise_Question_Bank.pdf",
+          "type": "file",
+          "ext": ".pdf"
+        },
+        {
+          "name": "qa_report_v2.md",
+          "path": "English/qa_report_v2.md",
+          "type": "file",
+          "ext": ".md"
+        },
+        {
+          "name": "README.md",
+          "path": "English/README.md",
+          "type": "file",
+          "ext": ".md"
+        }
+      ]
+    },
+    {
+      "name": "Maths",
+      "path": "Maths",
+      "type": "dir",
+      "children": [
+        {
+          "name": "Applied_Maths_241_2027_Practice_Paper.pdf",
+          "path": "Maths/Applied_Maths_241_2027_Practice_Paper.pdf",
+          "type": "file",
+          "ext": ".pdf"
+        },
+        {
+          "name": "Applied_Maths_241_Topicwise_Question_Book.pdf",
+          "path": "Maths/Applied_Maths_241_Topicwise_Question_Book.pdf",
+          "type": "file",
+          "ext": ".pdf"
+        }
+      ]
+    }
+  ]
+}
