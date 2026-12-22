@@ -41,6 +41,68 @@
       ]
     },
     {
+      "name": "Business Studies",
+      "path": "Business Studies",
+      "type": "dir",
+      "children": [
+        {
+          "name": "Business_Studies_054_2027_Practice_Paper.pdf",
+          "path": "Business Studies/Business_Studies_054_2027_Practice_Paper.pdf",
+          "type": "file",
+          "ext": ".pdf"
+        },
+        {
+          "name": "Business_Studies_054_Topicwise_Question_Bank_Part1a.pdf",
+          "path": "Business Studies/Business_Studies_054_Topicwise_Question_Bank_Part1a.pdf",
+          "type": "file",
+          "ext": ".pdf"
+        },
+        {
+          "name": "Business_Studies_054_Topicwise_Question_Bank_Part1b.pdf",
+          "path": "Business Studies/Business_Studies_054_Topicwise_Question_Bank_Part1b.pdf",
+          "type": "file",
+          "ext": ".pdf"
+        },
+        {
+          "name": "Business_Studies_054_Topicwise_Question_Bank_Part2.pdf",
+          "path": "Business Studies/Business_Studies_054_Topicwise_Question_Bank_Part2.pdf",
+          "type": "file",
+          "ext": ".pdf"
+        },
+        {
+          "name": "README.md",
+          "path": "Business Studies/README.md",
+          "type": "file",
+          "ext": ".md"
+        }
+      ]
+    },
+    {
+      "name": "Economics",
+      "path": "Economics",
+      "type": "dir",
+      "children": [
+        {
+          "name": "Economics_030_2027_Practice_Paper.pdf",
+          "path": "Economics/Economics_030_2027_Practice_Paper.pdf",
+          "type": "file",
+          "ext": ".pdf"
+        },
+        {
+          "name": "Economics_030_Topicwise_Question_Bank.pdf",
+          "path": "Economics/Economics_030_Topicwise_Question_Bank.pdf",
+          "type": "file",
+          "ext": ".pdf"
+        },
+        {
+          "name": "README.md",
+          "path": "Economics/README.md",
+          "type": "file",
+          "ext": ".md"
+        }
+      ]
+    },
+    {
       "name": "English",
       "path": "English",
       "type": "dir",
